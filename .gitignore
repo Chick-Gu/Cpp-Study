@@ -1,0 +1,51 @@
+# C++ compilation artifacts
+*.obj
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.manifest
+
+# Build directories
+build/
+bin/
+obj/
+out/
+Debug/
+Release/
+
+# IDE and editor files
+.vs/
+.vscode/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.suo
+*.user
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Logs and temporary files
+*.log
+*.out
+*.tmp
+*.bak
+
+# Website folder (excluded as per user request)
+website/
+
+# CMake files
+CMakeLists.txt.user
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Clang/LLVM files
+*.dSYM/
